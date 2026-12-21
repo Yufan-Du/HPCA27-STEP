@@ -1,0 +1,12 @@
+[
+ {
+  "workload": "attention_core",
+  "correct": true,
+  "max_err_pct": 0.0766127535492948,
+  "step_us": 307.460009935312,
+  "step_timing": "wall-clock",
+  "xla_us": 626.2200040509924,
+  "speedup": 2.0367526956847035,
+  "error": null
+ }
+]

@@ -1,0 +1,12 @@
+[
+ {
+  "workload": "mha_qkv_proj",
+  "correct": true,
+  "max_err_pct": 0.3213735199781275,
+  "step_us": 256.0800057835877,
+  "step_timing": "wall-clock",
+  "xla_us": 453.68999417405576,
+  "speedup": 1.7716728519502907,
+  "error": null
+ }
+]

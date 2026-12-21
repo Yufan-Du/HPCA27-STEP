@@ -1,0 +1,12 @@
+[
+ {
+  "workload": "rope",
+  "correct": true,
+  "max_err_pct": 0.04768366813664437,
+  "step_us": 288.15898986067623,
+  "step_timing": "wall-clock",
+  "xla_us": 336.0199916642159,
+  "speedup": 1.166092343073108,
+  "error": null
+ }
+]

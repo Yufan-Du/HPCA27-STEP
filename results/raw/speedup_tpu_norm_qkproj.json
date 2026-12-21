@@ -1,0 +1,12 @@
+[
+ {
+  "workload": "norm_qkproj",
+  "correct": true,
+  "max_err_pct": 0.4516809894322334,
+  "step_us": 317.23000574856997,
+  "step_timing": "wall-clock",
+  "xla_us": 366.1800001282245,
+  "speedup": 1.1543044273638203,
+  "error": null
+ }
+]

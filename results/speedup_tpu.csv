@@ -1,0 +1,10 @@
+workload,case,correct,max_err_pct,xla_us,step_us,speedup,error
+RoPE,rope,PASS,0.0477,336.0,288.2,1.17,
+LayerNorm,layernorm,PASS,0.2939,165.2,163.7,1.01,
+MHA,attention_core,PASS,0.0766,626.2,307.5,2.04,
+GQA,gqa,PASS,0.0039,595.0,376.2,1.58,
+QKV Proj,mha_qkv_proj,PASS,0.3214,453.7,256.1,1.77,
+Norm+QKProj,norm_qkproj,PASS,0.4517,366.2,317.2,1.15,
+QKNorm,qknorm,PASS,0.0387,376.4,357.0,1.05,
+SwiGLU FFN,ffn_block,PASS,0.3442,1058.5,862.0,1.23,
+MatMul+ReLU,matmul_add_relu,PASS,0.2258,415.0,397.6,1.04,

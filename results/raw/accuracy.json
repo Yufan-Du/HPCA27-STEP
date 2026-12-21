@@ -1,0 +1,2350 @@
+[
+ {
+  "workload": "rope",
+  "kernel": 0,
+  "selected": true,
+  "config": "selected",
+  "configurations": 2160,
+  "sampled": 24,
+  "distinct_kernels": 1,
+  "measured_us": 405.0,
+  "estimated_us": 372.24399930348517,
+  "estimated_busy_us": {
+   "PE": 0.0,
+   "DVE": 361.6814299581737,
+   "ACT": 205.40607999999963,
+   "POOL": 126.1,
+   "DMA": 174.06202413101678
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 1532,
+  "undecoded": [],
+  "measure_s": 12.6
+ },
+ {
+  "workload": "layernorm",
+  "kernel": 0,
+  "selected": true,
+  "config": "selected",
+  "configurations": 864,
+  "sampled": 24,
+  "distinct_kernels": 1,
+  "measured_us": 60.0,
+  "estimated_us": 37.839875210810746,
+  "estimated_busy_us": {
+   "PE": 1.049,
+   "DVE": 16.834256039052796,
+   "ACT": 22.959240000000005,
+   "POOL": 5.2,
+   "DMA": 10.467725754176016
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 77,
+  "undecoded": [
+   "DVE I-6-0: undecoded opcode Pool",
+   "DVE I-6-1: undecoded opcode Pool",
+   "DVE I-6-2: undecoded opcode Pool",
+   "DVE I-6-3: undecoded opcode Pool",
+   "DVE I-6-4: undecoded opcode Pool"
+  ],
+  "measure_s": 11.9
+ },
+ {
+  "workload": "attention_core",
+  "kernel": 0,
+  "selected": true,
+  "config": "selected",
+  "configurations": 2025,
+  "sampled": 24,
+  "distinct_kernels": 1,
+  "measured_us": 3685.0,
+  "estimated_us": 4993.504504984216,
+  "estimated_busy_us": {
+   "PE": 2343.349,
+   "DVE": 3825.0929783683778,
+   "ACT": 2273.161119999987,
+   "POOL": 976.528257666245,
+   "DMA": 201.0453103288134
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 28093,
+  "undecoded": [
+   "DVE I-33-0: undecoded opcode Reciprocal",
+   "DVE I-33-1: undecoded opcode Reciprocal",
+   "DVE I-33-2: undecoded opcode Reciprocal",
+   "DVE I-33-3: undecoded opcode Reciprocal",
+   "DVE I-33-4: undecoded opcode Reciprocal"
+  ],
+  "measure_s": 20.4
+ },
+ {
+  "workload": "gqa",
+  "kernel": 0,
+  "selected": true,
+  "config": "selected",
+  "configurations": 2025,
+  "sampled": 24,
+  "distinct_kernels": 1,
+  "measured_us": 3255.0,
+  "estimated_us": 4598.358640329731,
+  "estimated_busy_us": {
+   "PE": 2268.271,
+   "DVE": 3937.1596450350567,
+   "ACT": 2179.631039999993,
+   "POOL": 421.2,
+   "DMA": 186.1997929571304
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 28026,
+  "undecoded": [
+   "DVE I-36-0: undecoded opcode Reciprocal",
+   "DVE I-36-1: undecoded opcode Reciprocal",
+   "DVE I-36-2: undecoded opcode Reciprocal",
+   "DVE I-36-3: undecoded opcode Reciprocal",
+   "DVE I-36-4: undecoded opcode Reciprocal"
+  ],
+  "measure_s": 17.9
+ },
+ {
+  "workload": "mha_qkv_proj",
+  "kernel": 0,
+  "selected": true,
+  "config": "selected",
+  "configurations": 34230,
+  "sampled": 24,
+  "distinct_kernels": 16,
+  "measured_us": 1499.0,
+  "estimated_us": 1433.7237218467612,
+  "estimated_busy_us": {
+   "PE": 903.547,
+   "DVE": 354.1317471873669,
+   "ACT": 0.0,
+   "POOL": 208.0,
+   "DMA": 1117.7941278725052
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 6606,
+  "undecoded": [],
+  "measure_s": 15.0
+ },
+ {
+  "workload": "mha_qkv_proj",
+  "kernel": 1,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 256, 'K': 2048, 'M': 512} placement=8",
+  "configurations": 34230,
+  "sampled": 24,
+  "distinct_kernels": 16,
+  "measured_us": 1900.0,
+  "estimated_us": 1712.6527278130827,
+  "estimated_busy_us": {
+   "PE": 953.3915,
+   "DVE": 392.5317471873764,
+   "ACT": 0.0,
+   "POOL": 291.2,
+   "DMA": 1637.2988235326625
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 11950,
+  "undecoded": [],
+  "measure_s": 15.9
+ },
+ {
+  "workload": "mha_qkv_proj",
+  "kernel": 2,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 512, 'K': 2048, 'M': 128} placement=55",
+  "configurations": 34230,
+  "sampled": 24,
+  "distinct_kernels": 16,
+  "measured_us": 1654.0,
+  "estimated_us": 1450.360956855276,
+  "estimated_busy_us": {
+   "PE": 919.485,
+   "DVE": 354.1317471873669,
+   "ACT": 0.0,
+   "POOL": 208.0,
+   "DMA": 1199.8970814602492
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 6757,
+  "undecoded": [],
+  "measure_s": 14.3
+ },
+ {
+  "workload": "mha_qkv_proj",
+  "kernel": 3,
+  "selected": false,
+  "config": "group 0 perm=M_N_K tiles={'M': 1024, 'N': 256, 'K': 128} placement=13",
+  "configurations": 34230,
+  "sampled": 24,
+  "distinct_kernels": 16,
+  "measured_us": 1661.0,
+  "estimated_us": 1417.2068735860912,
+  "estimated_busy_us": {
+   "PE": 893.3425,
+   "DVE": 392.5317471873764,
+   "ACT": 0.0,
+   "POOL": 291.2,
+   "DMA": 872.1791392608379
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 10884,
+  "undecoded": [],
+  "measure_s": 14.9
+ },
+ {
+  "workload": "mha_qkv_proj",
+  "kernel": 4,
+  "selected": false,
+  "config": "group 0 perm=N_M_K tiles={'N': 4096, 'M': 1024, 'K': 256} placement=15",
+  "configurations": 34230,
+  "sampled": 24,
+  "distinct_kernels": 16,
+  "measured_us": 2002.0,
+  "estimated_us": 1731.2614952656518,
+  "estimated_busy_us": {
+   "PE": 1152.894,
+   "DVE": 827.3807954998091,
+   "ACT": 19.609839999999984,
+   "POOL": 178.1,
+   "DMA": 1039.7404486224425
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 13090,
+  "undecoded": [],
+  "measure_s": 15.2
+ },
+ {
+  "workload": "mha_qkv_proj",
+  "kernel": 5,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 4096, 'K': 512, 'M': 128} placement=5",
+  "configurations": 34230,
+  "sampled": 24,
+  "distinct_kernels": 16,
+  "measured_us": 1968.0,
+  "estimated_us": 1678.8348459238491,
+  "estimated_busy_us": {
+   "PE": 1133.76,
+   "DVE": 830.7974621664762,
+   "ACT": 16.45003999999999,
+   "POOL": 176.8,
+   "DMA": 1047.246141559812
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 13070,
+  "undecoded": [],
+  "measure_s": 15.6
+ },
+ {
+  "workload": "mha_qkv_proj",
+  "kernel": 6,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 2048, 'K': 512, 'M': 2048} placement=45",
+  "configurations": 34230,
+  "sampled": 24,
+  "distinct_kernels": 16,
+  "measured_us": 1531.0,
+  "estimated_us": 1464.039477030017,
+  "estimated_busy_us": {
+   "PE": 905.403,
+   "DVE": 339.7317471873675,
+   "ACT": 0.0,
+   "POOL": 145.6,
+   "DMA": 793.9605357463112
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 5912,
+  "undecoded": [],
+  "measure_s": 17.0
+ },
+ {
+  "workload": "mha_qkv_proj",
+  "kernel": 7,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 512, 'K': 256, 'M': 1024} placement=2",
+  "configurations": 34230,
+  "sampled": 24,
+  "distinct_kernels": 16,
+  "measured_us": 1568.0,
+  "estimated_us": 1480.5637039148735,
+  "estimated_busy_us": {
+   "PE": 911.473,
+   "DVE": 354.1317471873669,
+   "ACT": 0.0,
+   "POOL": 208.0,
+   "DMA": 1170.6018238947267
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 6717,
+  "undecoded": [],
+  "measure_s": 15.2
+ },
+ {
+  "workload": "mha_qkv_proj",
+  "kernel": 8,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 256, 'K': 128, 'M': 128} placement=8",
+  "configurations": 34230,
+  "sampled": 24,
+  "distinct_kernels": 16,
+  "measured_us": 2011.0,
+  "estimated_us": 1691.135405324955,
+  "estimated_busy_us": {
+   "PE": 969.854,
+   "DVE": 392.5317471873764,
+   "ACT": 0.0,
+   "POOL": 291.2,
+   "DMA": 1655.7191444584284
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 12050,
+  "undecoded": [],
+  "measure_s": 15.7
+ },
+ {
+  "workload": "mha_qkv_proj",
+  "kernel": 9,
+  "selected": false,
+  "config": "group 0 perm=N_M_K tiles={'N': 2048, 'M': 256, 'K': 1024} placement=35",
+  "configurations": 34230,
+  "sampled": 24,
+  "distinct_kernels": 16,
+  "measured_us": 1515.0,
+  "estimated_us": 1463.7075979396561,
+  "estimated_busy_us": {
+   "PE": 903.715,
+   "DVE": 339.7317471873676,
+   "ACT": 0.0,
+   "POOL": 145.6,
+   "DMA": 794.4575327912096
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 5933,
+  "undecoded": [],
+  "measure_s": 14.0
+ },
+ {
+  "workload": "mha_qkv_proj",
+  "kernel": 10,
+  "selected": false,
+  "config": "group 0 perm=M_K_N_interleaved tiles={'M': 256, 'K': 1024, 'N': 1024} placement=11",
+  "configurations": 34230,
+  "sampled": 24,
+  "distinct_kernels": 16,
+  "measured_us": 1715.0,
+  "estimated_us": 1667.246408983736,
+  "estimated_busy_us": {
+   "PE": 946.473,
+   "DVE": 344.53174718736835,
+   "ACT": 0.0,
+   "POOL": 166.4,
+   "DMA": 1586.1765728313383
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 7084,
+  "undecoded": [],
+  "measure_s": 15.9
+ },
+ {
+  "workload": "mha_qkv_proj",
+  "kernel": 11,
+  "selected": false,
+  "config": "group 0 perm=N_M_K tiles={'N': 128, 'M': 2048, 'K': 2048} placement=34",
+  "configurations": 34230,
+  "sampled": 24,
+  "distinct_kernels": 16,
+  "measured_us": 2975.0,
+  "estimated_us": 2659.2471601287393,
+  "estimated_busy_us": {
+   "PE": 1261.211,
+   "DVE": 469.331747187356,
+   "ACT": 0.0,
+   "POOL": 457.6,
+   "DMA": 2483.7145482244173
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 22301,
+  "undecoded": [],
+  "measure_s": 19.1
+ },
+ {
+  "workload": "mha_qkv_proj",
+  "kernel": 12,
+  "selected": false,
+  "config": "group 0 perm=N_M_K tiles={'N': 4096, 'M': 256, 'K': 1024} placement=31",
+  "configurations": 34230,
+  "sampled": 24,
+  "distinct_kernels": 16,
+  "measured_us": 1967.0,
+  "estimated_us": 1692.5534137938973,
+  "estimated_busy_us": {
+   "PE": 1142.146,
+   "DVE": 832.164128833143,
+   "ACT": 15.186119999999992,
+   "POOL": 176.8,
+   "DMA": 1039.9185836686531
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 13052,
+  "undecoded": [],
+  "measure_s": 14.7
+ },
+ {
+  "workload": "mha_qkv_proj",
+  "kernel": 13,
+  "selected": false,
+  "config": "group 0 perm=N_M_K tiles={'N': 512, 'M': 256, 'K': 2048} placement=49",
+  "configurations": 34230,
+  "sampled": 24,
+  "distinct_kernels": 16,
+  "measured_us": 1640.0,
+  "estimated_us": 1463.5859359766646,
+  "estimated_busy_us": {
+   "PE": 903.469,
+   "DVE": 354.1317471873669,
+   "ACT": 0.0,
+   "POOL": 208.0,
+   "DMA": 1190.4246775919391
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 6729,
+  "undecoded": [],
+  "measure_s": 16.0
+ },
+ {
+  "workload": "mha_qkv_proj",
+  "kernel": 14,
+  "selected": false,
+  "config": "group 0 perm=N_M_K tiles={'N': 128, 'M': 256, 'K': 4096} placement=29",
+  "configurations": 34230,
+  "sampled": 24,
+  "distinct_kernels": 16,
+  "measured_us": 2784.0,
+  "estimated_us": 2501.052352050212,
+  "estimated_busy_us": {
+   "PE": 1085.102,
+   "DVE": 430.9317471873667,
+   "ACT": 0.0,
+   "POOL": 457.6,
+   "DMA": 2482.6811467361185
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 22124,
+  "undecoded": [],
+  "measure_s": 19.3
+ },
+ {
+  "workload": "mha_qkv_proj",
+  "kernel": 15,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 128, 'K': 256, 'M': 512} placement=45",
+  "configurations": 34230,
+  "sampled": 24,
+  "distinct_kernels": 16,
+  "measured_us": 2762.0,
+  "estimated_us": 2509.3872244788404,
+  "estimated_busy_us": {
+   "PE": 1087.829,
+   "DVE": 411.73174718736226,
+   "ACT": 0.0,
+   "POOL": 457.6,
+   "DMA": 2481.5103027468367
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 21885,
+  "undecoded": [],
+  "measure_s": 18.8
+ },
+ {
+  "workload": "norm_qkproj",
+  "kernel": 0,
+  "selected": true,
+  "config": "selected",
+  "configurations": 61614,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 1307.0,
+  "estimated_us": 1242.402130486382,
+  "estimated_busy_us": {
+   "PE": 964.667,
+   "DVE": 379.56612218736706,
+   "ACT": 98.24667999999976,
+   "POOL": 176.8,
+   "DMA": 857.2414359673465
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 7151,
+  "undecoded": [
+   "Activation I-16-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 15.5
+ },
+ {
+  "workload": "norm_qkproj",
+  "kernel": 1,
+  "selected": false,
+  "config": "group 0 perm=M_K_N_interleaved tiles={'M': 2048, 'K': 256, 'N': 2048} placement=71",
+  "configurations": 61614,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 1466.0,
+  "estimated_us": 1411.4773321914026,
+  "estimated_busy_us": {
+   "PE": 1016.672,
+   "DVE": 348.68278885403606,
+   "ACT": 100.28007999999976,
+   "POOL": 115.7,
+   "DMA": 856.5172160344279
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 6711,
+  "undecoded": [
+   "Activation I-16-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 15.2
+ },
+ {
+  "workload": "norm_qkproj",
+  "kernel": 2,
+  "selected": false,
+  "config": "group 0 perm=M_N_K tiles={'M': 1024, 'N': 512, 'K': 128} placement=191",
+  "configurations": 61614,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 1299.0,
+  "estimated_us": 1256.7988161400804,
+  "estimated_busy_us": {
+   "PE": 967.812,
+   "DVE": 379.98278885403386,
+   "ACT": 97.83999999999978,
+   "POOL": 176.8,
+   "DMA": 593.622564338524
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 6795,
+  "undecoded": [
+   "Activation I-16-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 13.7
+ },
+ {
+  "workload": "norm_qkproj",
+  "kernel": 3,
+  "selected": false,
+  "config": "group 0 perm=M_K_N_interleaved tiles={'M': 512, 'K': 1024, 'N': 4096} placement=20",
+  "configurations": 61614,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 1777.0,
+  "estimated_us": 1476.2420207106593,
+  "estimated_busy_us": {
+   "PE": 1151.312,
+   "DVE": 720.71476329152,
+   "ACT": 19.609839999999984,
+   "POOL": 136.5,
+   "DMA": 793.229462933602
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 12434,
+  "undecoded": [],
+  "measure_s": 15.3
+ },
+ {
+  "workload": "norm_qkproj",
+  "kernel": 4,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 256, 'K': 512, 'M': 256} placement=23",
+  "configurations": 61614,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 3035.0,
+  "estimated_us": 2411.6163403648948,
+  "estimated_busy_us": {
+   "PE": 1914.7795,
+   "DVE": 1487.9280304161473,
+   "ACT": 1636.4779600000054,
+   "POOL": 260.0,
+   "DMA": 466.4649131882985
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 26041,
+  "undecoded": [
+   "Activation I-18-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-18-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-18-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-18-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-18-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 16.8
+ },
+ {
+  "workload": "norm_qkproj",
+  "kernel": 5,
+  "selected": false,
+  "config": "group 0 perm=M_N_K tiles={'M': 1024, 'N': 1024, 'K': 4096} placement=130",
+  "configurations": 61614,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 1347.0,
+  "estimated_us": 1296.4836206284094,
+  "estimated_busy_us": {
+   "PE": 974.19,
+   "DVE": 360.7827888540352,
+   "ACT": 97.83999999999972,
+   "POOL": 135.2,
+   "DMA": 591.0980145339166
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 6458,
+  "undecoded": [
+   "Activation I-16-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 15.2
+ },
+ {
+  "workload": "norm_qkproj",
+  "kernel": 6,
+  "selected": false,
+  "config": "group 0 perm=M_N_K tiles={'M': 128, 'N': 512, 'K': 128} placement=61",
+  "configurations": 61614,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 2070.0,
+  "estimated_us": 2214.1923393733123,
+  "estimated_busy_us": {
+   "PE": 1202.399,
+   "DVE": 385.8161221873672,
+   "ACT": 92.14647999999985,
+   "POOL": 114.4,
+   "DMA": 2205.815964554747
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 8693,
+  "undecoded": [
+   "Activation I-16-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 17.0
+ },
+ {
+  "workload": "norm_qkproj",
+  "kernel": 7,
+  "selected": false,
+  "config": "group 0 perm=M_N_K tiles={'M': 512, 'N': 256, 'K': 512} placement=120",
+  "configurations": 61614,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 1323.0,
+  "estimated_us": 1250.4115784805647,
+  "estimated_busy_us": {
+   "PE": 967.9625,
+   "DVE": 401.6827888540379,
+   "ACT": 95.3999199999998,
+   "POOL": 176.8,
+   "DMA": 847.969322529249
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 11379,
+  "undecoded": [
+   "Activation I-16-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 15.0
+ },
+ {
+  "workload": "norm_qkproj",
+  "kernel": 8,
+  "selected": false,
+  "config": "group 0 perm=M_N_K tiles={'M': 2048, 'N': 1024, 'K': 256} placement=26",
+  "configurations": 61614,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 1338.0,
+  "estimated_us": 1264.5628426091944,
+  "estimated_busy_us": {
+   "PE": 966.557,
+   "DVE": 361.61612218736866,
+   "ACT": 97.02663999999979,
+   "POOL": 135.2,
+   "DMA": 842.0256216434636
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 6859,
+  "undecoded": [
+   "Activation I-16-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 16.7
+ },
+ {
+  "workload": "norm_qkproj",
+  "kernel": 9,
+  "selected": false,
+  "config": "group 0 perm=M_N_K tiles={'M': 2048, 'N': 256, 'K': 4096} placement=93",
+  "configurations": 61614,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 1312.0,
+  "estimated_us": 1253.9530373204702,
+  "estimated_busy_us": {
+   "PE": 967.023,
+   "DVE": 440.49945552071404,
+   "ACT": 94.99323999999977,
+   "POOL": 260.0,
+   "DMA": 462.86569807976184
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 11421,
+  "undecoded": [
+   "Activation I-16-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 14.3
+ },
+ {
+  "workload": "norm_qkproj",
+  "kernel": 10,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 1024, 'K': 1024, 'M': 2048} placement=21",
+  "configurations": 61614,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 1885.0,
+  "estimated_us": 1646.433493513465,
+  "estimated_busy_us": {
+   "PE": 1204.314,
+   "DVE": 584.1151704997922,
+   "ACT": 400.1180799999999,
+   "POOL": 135.2,
+   "DMA": 684.4375373651854
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 9677,
+  "undecoded": [
+   "Activation I-18-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-18-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-18-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-18-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-18-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 15.2
+ },
+ {
+  "workload": "norm_qkproj",
+  "kernel": 11,
+  "selected": false,
+  "config": "group 0 perm=M_K_N_interleaved tiles={'M': 2048, 'K': 128, 'N': 128} placement=88",
+  "configurations": 61614,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 1337.0,
+  "estimated_us": 1295.2844339003857,
+  "estimated_busy_us": {
+   "PE": 1000.611,
+   "DVE": 557.3661221873591,
+   "ACT": 93.3665199999998,
+   "POOL": 426.4,
+   "DMA": 464.5581359707289
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 21155,
+  "undecoded": [
+   "Activation I-16-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 17.3
+ },
+ {
+  "workload": "norm_qkproj",
+  "kernel": 12,
+  "selected": false,
+  "config": "group 0 perm=M_N_K tiles={'M': 1024, 'N': 128, 'K': 2048} placement=137",
+  "configurations": 61614,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 1342.0,
+  "estimated_us": 1284.5496282894935,
+  "estimated_busy_us": {
+   "PE": 997.428,
+   "DVE": 554.8661221873641,
+   "ACT": 95.80659999999979,
+   "POOL": 426.4,
+   "DMA": 595.7926053973204
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 21414,
+  "undecoded": [
+   "Activation I-16-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 16.7
+ },
+ {
+  "workload": "norm_qkproj",
+  "kernel": 13,
+  "selected": false,
+  "config": "group 0 perm=N_M_K tiles={'N': 1024, 'M': 1024, 'K': 2048} placement=0",
+  "configurations": 61614,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 2508.0,
+  "estimated_us": 1838.981941834163,
+  "estimated_busy_us": {
+   "PE": 1235.899,
+   "DVE": 614.5474621664605,
+   "ACT": 389.13772000000006,
+   "POOL": 135.2,
+   "DMA": 895.3555102654658
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 10320,
+  "undecoded": [
+   "Activation I-18-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-18-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-18-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-18-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-18-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 15.6
+ },
+ {
+  "workload": "norm_qkproj",
+  "kernel": 14,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 256, 'K': 1024, 'M': 128} placement=7",
+  "configurations": 61614,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 3090.0,
+  "estimated_us": 2400.1305904117644,
+  "estimated_busy_us": {
+   "PE": 1924.682,
+   "DVE": 1722.5780304161626,
+   "ACT": 1444.9316800000151,
+   "POOL": 260.0,
+   "DMA": 460.633813048623
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 26553,
+  "undecoded": [
+   "Activation I-18-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-18-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-18-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-18-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-18-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 16.5
+ },
+ {
+  "workload": "norm_qkproj",
+  "kernel": 15,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 512, 'K': 4096, 'M': 128} placement=6",
+  "configurations": 61614,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 2119.0,
+  "estimated_us": 1774.7786324490362,
+  "estimated_busy_us": {
+   "PE": 1399.064,
+   "DVE": 924.1472349163754,
+   "ACT": 780.6525600000141,
+   "POOL": 176.8,
+   "DMA": 463.00915901928573
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 13743,
+  "undecoded": [
+   "Activation I-18-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-18-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-18-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-18-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-18-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 16.6
+ },
+ {
+  "workload": "norm_qkproj",
+  "kernel": 16,
+  "selected": false,
+  "config": "group 0 perm=M_N_K tiles={'M': 256, 'N': 4096, 'K': 256} placement=59",
+  "configurations": 61614,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 1745.0,
+  "estimated_us": 1465.848014217277,
+  "estimated_busy_us": {
+   "PE": 1145.692,
+   "DVE": 723.4480966248536,
+   "ACT": 17.08199999999999,
+   "POOL": 135.2,
+   "DMA": 791.5748657212439
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 12426,
+  "undecoded": [],
+  "measure_s": 16.1
+ },
+ {
+  "workload": "norm_qkproj",
+  "kernel": 17,
+  "selected": false,
+  "config": "group 0 perm=M_N_K tiles={'M': 2048, 'N': 512, 'K': 4096} placement=27",
+  "configurations": 61614,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 1364.0,
+  "estimated_us": 1303.23186456035,
+  "estimated_busy_us": {
+   "PE": 979.993,
+   "DVE": 382.4827888540329,
+   "ACT": 95.39991999999971,
+   "POOL": 176.8,
+   "DMA": 461.53368475752535
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 6570,
+  "undecoded": [
+   "Activation I-16-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 13.7
+ },
+ {
+  "workload": "norm_qkproj",
+  "kernel": 18,
+  "selected": false,
+  "config": "group 0 perm=M_N_K tiles={'M': 256, 'N': 256, 'K': 256} placement=55",
+  "configurations": 61614,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 1340.0,
+  "estimated_us": 1385.0853423945412,
+  "estimated_busy_us": {
+   "PE": 999.7615,
+   "DVE": 396.68278885403737,
+   "ACT": 100.28007999999977,
+   "POOL": 260.0,
+   "DMA": 1343.667461990722
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 12358,
+  "undecoded": [
+   "Activation I-16-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-16-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 14.8
+ },
+ {
+  "workload": "qknorm",
+  "kernel": 0,
+  "selected": true,
+  "config": "selected",
+  "configurations": 900,
+  "sampled": 24,
+  "distinct_kernels": 5,
+  "measured_us": 2018.0,
+  "estimated_us": 2002.962332894211,
+  "estimated_busy_us": {
+   "PE": 961.395,
+   "DVE": 1055.5783476453867,
+   "ACT": 1940.9154399998945,
+   "POOL": 374.4,
+   "DMA": 752.9913537771046
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 11238,
+  "undecoded": [
+   "Activation I-13-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-13-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-13-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-13-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-13-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 15.6
+ },
+ {
+  "workload": "qknorm",
+  "kernel": 1,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 2048, 'K': 128, 'M': 256} placement=0",
+  "configurations": 900,
+  "sampled": 24,
+  "distinct_kernels": 5,
+  "measured_us": 2068.0,
+  "estimated_us": 2068.9393085876195,
+  "estimated_busy_us": {
+   "PE": 976.294,
+   "DVE": 1080.1450143120474,
+   "ACT": 2002.867839999884,
+   "POOL": 374.4,
+   "DMA": 752.9913537771106
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 11878,
+  "undecoded": [
+   "Activation I-13-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-13-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-13-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-13-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-13-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 15.0
+ },
+ {
+  "workload": "qknorm",
+  "kernel": 2,
+  "selected": false,
+  "config": "group 0 perm=N_M_K tiles={'N': 1024, 'M': 1024, 'K': 128} placement=7",
+  "configurations": 900,
+  "sampled": 24,
+  "distinct_kernels": 5,
+  "measured_us": 2022.0,
+  "estimated_us": 1954.5721207852123,
+  "estimated_busy_us": {
+   "PE": 1021.556,
+   "DVE": 1116.4116809787138,
+   "ACT": 1904.1206399998969,
+   "POOL": 374.4,
+   "DMA": 752.9913537771068
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 11460,
+  "undecoded": [
+   "Activation I-13-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-13-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-13-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-13-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-13-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 14.8
+ },
+ {
+  "workload": "qknorm",
+  "kernel": 3,
+  "selected": false,
+  "config": "group 0 perm=M_N_K tiles={'M': 128, 'N': 2048, 'K': 128} placement=5",
+  "configurations": 900,
+  "sampled": 24,
+  "distinct_kernels": 5,
+  "measured_us": 2053.0,
+  "estimated_us": 2058.6251627650354,
+  "estimated_busy_us": {
+   "PE": 977.66,
+   "DVE": 1084.7116809787135,
+   "ACT": 1998.025679999883,
+   "POOL": 374.4,
+   "DMA": 752.9913537771097
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 11839,
+  "undecoded": [
+   "Activation I-13-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-13-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-13-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-13-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-13-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 15.3
+ },
+ {
+  "workload": "qknorm",
+  "kernel": 4,
+  "selected": false,
+  "config": "group 0 perm=N_M_K tiles={'N': 128, 'M': 2048, 'K': 128} placement=4",
+  "configurations": 900,
+  "sampled": 24,
+  "distinct_kernels": 5,
+  "measured_us": 2017.0,
+  "estimated_us": 1954.654894924077,
+  "estimated_busy_us": {
+   "PE": 1097.324,
+   "DVE": 1124.8783476453787,
+   "ACT": 1884.7022399999018,
+   "POOL": 374.4,
+   "DMA": 752.9913537771091
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 11505,
+  "undecoded": [
+   "Activation I-13-0: undecoded opcode ActivationReadAccumulator",
+   "Activation I-13-1: undecoded opcode ActivationReadAccumulator",
+   "Activation I-13-2: undecoded opcode ActivationReadAccumulator",
+   "Activation I-13-3: undecoded opcode ActivationReadAccumulator",
+   "Activation I-13-4: undecoded opcode ActivationReadAccumulator"
+  ],
+  "measure_s": 16.5
+ },
+ {
+  "workload": "ffn_block",
+  "kernel": 0,
+  "selected": true,
+  "config": "selected",
+  "configurations": 13040,
+  "sampled": 24,
+  "distinct_kernels": 14,
+  "measured_us": 7759.0,
+  "estimated_us": 7451.791770415509,
+  "estimated_busy_us": {
+   "PE": 7328.439,
+   "DVE": 1208.6805682497059,
+   "ACT": 223.7329199999994,
+   "POOL": 312.0,
+   "DMA": 4717.18908495799
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 46561,
+  "undecoded": [],
+  "measure_s": 28.2
+ },
+ {
+  "workload": "ffn_block",
+  "kernel": 1,
+  "selected": false,
+  "config": "group 0 perm=M_K_N_interleaved tiles={'M': 1024, 'K': 512, 'N': 128} placement=16",
+  "configurations": 13040,
+  "sampled": 24,
+  "distinct_kernels": 14,
+  "measured_us": 7758.0,
+  "estimated_us": 7548.660399230024,
+  "estimated_busy_us": {
+   "PE": 7495.205,
+   "DVE": 1525.4805682496494,
+   "ACT": 948.2474800000246,
+   "POOL": 998.4,
+   "DMA": 3167.9878677161514
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 116657,
+  "undecoded": [],
+  "measure_s": 38.5
+ },
+ {
+  "workload": "ffn_block",
+  "kernel": 2,
+  "selected": false,
+  "config": "group 1 perm=N_K_M_interleaved tiles={'N': 128, 'K': 256, 'M': 512} placement=2",
+  "configurations": 13040,
+  "sampled": 24,
+  "distinct_kernels": 14,
+  "measured_us": 11988.0,
+  "estimated_us": 10401.790675718574,
+  "estimated_busy_us": {
+   "PE": 8739.972,
+   "DVE": 1266.2805682496762,
+   "ACT": 223.7329199999994,
+   "POOL": 561.6,
+   "DMA": 8483.220338237797
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 108632,
+  "undecoded": [],
+  "measure_s": 44.1
+ },
+ {
+  "workload": "ffn_block",
+  "kernel": 3,
+  "selected": false,
+  "config": "group 0 perm=M_N_K tiles={'M': 512, 'N': 128, 'K': 1024} placement=6",
+  "configurations": 13040,
+  "sampled": 24,
+  "distinct_kernels": 14,
+  "measured_us": 7737.0,
+  "estimated_us": 7503.997400222777,
+  "estimated_busy_us": {
+   "PE": 7487.7,
+   "DVE": 1525.4805682496494,
+   "ACT": 948.2474800000246,
+   "POOL": 998.4,
+   "DMA": 4579.898569941357
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 118779,
+  "undecoded": [],
+  "measure_s": 40.3
+ },
+ {
+  "workload": "ffn_block",
+  "kernel": 4,
+  "selected": false,
+  "config": "group 0 perm=M_K_N_interleaved tiles={'M': 256, 'K': 1024, 'N': 4096} placement=35",
+  "configurations": 13040,
+  "sampled": 24,
+  "distinct_kernels": 14,
+  "measured_us": 22855.0,
+  "estimated_us": 15805.45860488489,
+  "estimated_busy_us": {
+   "PE": 8615.128,
+   "DVE": 1018.7296851976388,
+   "ACT": 171.48972000000012,
+   "POOL": 83.2,
+   "DMA": 13757.604694295707
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 102929,
+  "undecoded": [],
+  "measure_s": 38.0
+ },
+ {
+  "workload": "ffn_block",
+  "kernel": 5,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 128, 'K': 2048, 'M': 2048} placement=5",
+  "configurations": 13040,
+  "sampled": 24,
+  "distinct_kernels": 14,
+  "measured_us": 7795.0,
+  "estimated_us": 7543.365625972655,
+  "estimated_busy_us": {
+   "PE": 7502.052,
+   "DVE": 1525.4805682496497,
+   "ACT": 948.2474800000242,
+   "POOL": 998.4,
+   "DMA": 2476.059493982121
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 115228,
+  "undecoded": [],
+  "measure_s": 36.6
+ },
+ {
+  "workload": "ffn_block",
+  "kernel": 6,
+  "selected": false,
+  "config": "group 0 perm=M_K_N_interleaved tiles={'M': 2048, 'K': 4096, 'N': 512} placement=10",
+  "configurations": 13040,
+  "sampled": 24,
+  "distinct_kernels": 14,
+  "measured_us": 7545.0,
+  "estimated_us": 7341.450844667223,
+  "estimated_busy_us": {
+   "PE": 7311.501,
+   "DVE": 1208.6805682497059,
+   "ACT": 223.7329199999994,
+   "POOL": 312.0,
+   "DMA": 4574.674215570547
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 44202,
+  "undecoded": [],
+  "measure_s": 27.2
+ },
+ {
+  "workload": "ffn_block",
+  "kernel": 7,
+  "selected": false,
+  "config": "group 0 perm=M_K_N_interleaved tiles={'M': 1024, 'K': 1024, 'N': 1024} placement=15",
+  "configurations": 13040,
+  "sampled": 24,
+  "distinct_kernels": 14,
+  "measured_us": 7590.0,
+  "estimated_us": 7436.083568390935,
+  "estimated_busy_us": {
+   "PE": 7328.546,
+   "DVE": 1103.0805682496912,
+   "ACT": 191.80651999999955,
+   "POOL": 197.6,
+   "DMA": 4554.960720960429
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 42994,
+  "undecoded": [],
+  "measure_s": 26.8
+ },
+ {
+  "workload": "ffn_block",
+  "kernel": 8,
+  "selected": false,
+  "config": "group 1 perm=N_K_M_interleaved tiles={'N': 1024, 'K': 2048, 'M': 1024} placement=1",
+  "configurations": 13040,
+  "sampled": 24,
+  "distinct_kernels": 14,
+  "measured_us": 8752.0,
+  "estimated_us": 7511.709658130955,
+  "estimated_busy_us": {
+   "PE": 7471.356,
+   "DVE": 1964.7440626243458,
+   "ACT": 231.31643999999932,
+   "POOL": 270.4,
+   "DMA": 4514.906559123663
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 48948,
+  "undecoded": [],
+  "measure_s": 26.5
+ },
+ {
+  "workload": "ffn_block",
+  "kernel": 9,
+  "selected": false,
+  "config": "group 0 perm=M_K_N_interleaved tiles={'M': 128, 'K': 128, 'N': 2048} placement=18",
+  "configurations": 13040,
+  "sampled": 24,
+  "distinct_kernels": 14,
+  "measured_us": 12047.0,
+  "estimated_us": 13026.955885280997,
+  "estimated_busy_us": {
+   "PE": 10140.004,
+   "DVE": 994.2810440934915,
+   "ACT": 183.0993200000002,
+   "POOL": 166.4,
+   "DMA": 12156.998144809204
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 54589,
+  "undecoded": [],
+  "measure_s": 43.6
+ },
+ {
+  "workload": "ffn_block",
+  "kernel": 10,
+  "selected": false,
+  "config": "group 0 perm=M_K_N_interleaved tiles={'M': 256, 'K': 4096, 'N': 2048} placement=14",
+  "configurations": 13040,
+  "sampled": 24,
+  "distinct_kernels": 14,
+  "measured_us": 7790.0,
+  "estimated_us": 7989.119096498751,
+  "estimated_busy_us": {
+   "PE": 6387.725,
+   "DVE": 994.2810440934915,
+   "ACT": 183.0993200000002,
+   "POOL": 166.4,
+   "DMA": 6958.619521740554
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 41967,
+  "undecoded": [],
+  "measure_s": 31.6
+ },
+ {
+  "workload": "ffn_block",
+  "kernel": 11,
+  "selected": false,
+  "config": "group 0 perm=M_K_N_interleaved tiles={'M': 256, 'K': 1024, 'N': 512} placement=5",
+  "configurations": 13040,
+  "sampled": 24,
+  "distinct_kernels": 14,
+  "measured_us": 7681.0,
+  "estimated_us": 8113.440715537982,
+  "estimated_busy_us": {
+   "PE": 7544.308,
+   "DVE": 1208.6805682497059,
+   "ACT": 223.7329199999994,
+   "POOL": 312.0,
+   "DMA": 7210.427250890768
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 48384,
+  "undecoded": [],
+  "measure_s": 32.0
+ },
+ {
+  "workload": "ffn_block",
+  "kernel": 12,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 256, 'K': 1024, 'M': 256} placement=2",
+  "configurations": 13040,
+  "sampled": 24,
+  "distinct_kernels": 14,
+  "measured_us": 7755.0,
+  "estimated_us": 8118.2775193659045,
+  "estimated_busy_us": {
+   "PE": 7531.9505,
+   "DVE": 1314.2805682496796,
+   "ACT": 223.7329199999994,
+   "POOL": 540.8,
+   "DMA": 7206.28942429222
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 72478,
+  "undecoded": [],
+  "measure_s": 34.7
+ },
+ {
+  "workload": "ffn_block",
+  "kernel": 13,
+  "selected": false,
+  "config": "group 1 perm=M_K_N_interleaved tiles={'M': 128, 'K': 1024, 'N': 4096} placement=5",
+  "configurations": 13040,
+  "sampled": 24,
+  "distinct_kernels": 14,
+  "measured_us": 8502.0,
+  "estimated_us": 8032.227336409631,
+  "estimated_busy_us": {
+   "PE": 7953.366,
+   "DVE": 2661.377395957835,
+   "ACT": 247.7473999999991,
+   "POOL": 239.2,
+   "DMA": 4559.763313239595
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 62409,
+  "undecoded": [],
+  "measure_s": 30.8
+ },
+ {
+  "workload": "matmul_add_relu",
+  "kernel": 0,
+  "selected": true,
+  "config": "selected",
+  "configurations": 8802,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 2576.0,
+  "estimated_us": 2536.4390762547037,
+  "estimated_busy_us": {
+   "PE": 2518.823,
+   "DVE": 291.9668359530524,
+   "ACT": 312.2073200000006,
+   "POOL": 2059.2,
+   "DMA": 1173.1399655477899
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 18935,
+  "undecoded": [],
+  "measure_s": 16.4
+ },
+ {
+  "workload": "matmul_add_relu",
+  "kernel": 1,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 128, 'K': 2048, 'M': 2048} placement=11",
+  "configurations": 8802,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 6391.0,
+  "estimated_us": 6158.948349573306,
+  "estimated_busy_us": {
+   "PE": 4113.619,
+   "DVE": 425.76683595304786,
+   "ACT": 334.95788000000135,
+   "POOL": 2745.6,
+   "DMA": 5435.812671402158
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 66051,
+  "undecoded": [],
+  "measure_s": 31.3
+ },
+ {
+  "workload": "matmul_add_relu",
+  "kernel": 2,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 256, 'K': 4096, 'M': 256} placement=14",
+  "configurations": 8802,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 3759.0,
+  "estimated_us": 3319.5308841956685,
+  "estimated_busy_us": {
+   "PE": 2753.5005,
+   "DVE": 406.2668359530568,
+   "ACT": 255.330919999999,
+   "POOL": 1372.8,
+   "DMA": 3129.047061574557
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 31702,
+  "undecoded": [],
+  "measure_s": 21.1
+ },
+ {
+  "workload": "matmul_add_relu",
+  "kernel": 3,
+  "selected": false,
+  "config": "group 0 perm=M_N_K tiles={'M': 256, 'N': 1024, 'K': 512} placement=3",
+  "configurations": 8802,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 2736.0,
+  "estimated_us": 2702.2488162043305,
+  "estimated_busy_us": {
+   "PE": 2559.377,
+   "DVE": 329.1668359530519,
+   "ACT": 438.0655600000025,
+   "POOL": 1944.8,
+   "DMA": 2194.895873109993
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 17291,
+  "undecoded": [],
+  "measure_s": 17.3
+ },
+ {
+  "workload": "matmul_add_relu",
+  "kernel": 4,
+  "selected": false,
+  "config": "group 0 perm=N_M_K tiles={'N': 2048, 'M': 256, 'K': 512} placement=0",
+  "configurations": 8802,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 1925.0,
+  "estimated_us": 1882.7418505519554,
+  "estimated_busy_us": {
+   "PE": 1854.1075,
+   "DVE": 358.4837405416132,
+   "ACT": 364.4524000000011,
+   "POOL": 249.6,
+   "DMA": 859.5165151593357
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 11301,
+  "undecoded": [],
+  "measure_s": 14.6
+ },
+ {
+  "workload": "matmul_add_relu",
+  "kernel": 5,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 2048, 'K': 2048, 'M': 128} placement=6",
+  "configurations": 8802,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 1928.0,
+  "estimated_us": 1878.9846878374426,
+  "estimated_busy_us": {
+   "PE": 1852.606,
+   "DVE": 352.75040720827997,
+   "ACT": 369.7333600000011,
+   "POOL": 249.6,
+   "DMA": 853.9180011733239
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 11242,
+  "undecoded": [],
+  "measure_s": 16.6
+ },
+ {
+  "workload": "matmul_add_relu",
+  "kernel": 6,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 1024, 'K': 4096, 'M': 256} placement=5",
+  "configurations": 8802,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 2609.0,
+  "estimated_us": 2573.22953592294,
+  "estimated_busy_us": {
+   "PE": 2527.795,
+   "DVE": 424.1501692863844,
+   "ACT": 353.72264000000087,
+   "POOL": 343.2,
+   "DMA": 1130.0212854700928
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 15176,
+  "undecoded": [],
+  "measure_s": 15.8
+ },
+ {
+  "workload": "matmul_add_relu",
+  "kernel": 7,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 256, 'K': 512, 'M': 512} placement=10",
+  "configurations": 8802,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 3572.0,
+  "estimated_us": 3352.291650110495,
+  "estimated_busy_us": {
+   "PE": 2743.6965,
+   "DVE": 395.33350261972333,
+   "ACT": 265.442279999999,
+   "POOL": 1372.8,
+   "DMA": 3112.909213326811
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 31776,
+  "undecoded": [],
+  "measure_s": 23.4
+ },
+ {
+  "workload": "matmul_add_relu",
+  "kernel": 8,
+  "selected": false,
+  "config": "group 0 perm=M_K_N_interleaved tiles={'M': 128, 'K': 512, 'N': 256} placement=1",
+  "configurations": 8802,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 15062.0,
+  "estimated_us": 15101.92530104712,
+  "estimated_busy_us": {
+   "PE": 6596.5275,
+   "DVE": 489.066835953065,
+   "ACT": 291.6525199999962,
+   "POOL": 15100.8,
+   "DMA": 4044.7608630657987
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 54616,
+  "undecoded": [],
+  "measure_s": 24.3
+ },
+ {
+  "workload": "matmul_add_relu",
+  "kernel": 9,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 1024, 'K': 1024, 'M': 512} placement=14",
+  "configurations": 8802,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 2679.0,
+  "estimated_us": 2607.1708522912827,
+  "estimated_busy_us": {
+   "PE": 2535.767,
+   "DVE": 417.5335026197178,
+   "ACT": 359.585800000001,
+   "POOL": 343.2,
+   "DMA": 1088.1620234199158
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 15143,
+  "undecoded": [],
+  "measure_s": 16.3
+ },
+ {
+  "workload": "matmul_add_relu",
+  "kernel": 10,
+  "selected": false,
+  "config": "group 0 perm=M_K_N_interleaved tiles={'M': 2048, 'K': 4096, 'N': 512} placement=4",
+  "configurations": 8802,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 2591.0,
+  "estimated_us": 2541.39355138923,
+  "estimated_busy_us": {
+   "PE": 2521.095,
+   "DVE": 268.0501692863863,
+   "ACT": 334.3259200000013,
+   "POOL": 692.9,
+   "DMA": 427.18647491469716
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 15046,
+  "undecoded": [],
+  "measure_s": 15.3
+ },
+ {
+  "workload": "matmul_add_relu",
+  "kernel": 11,
+  "selected": false,
+  "config": "group 0 perm=N_M_K tiles={'N': 1024, 'M': 128, 'K': 128} placement=2",
+  "configurations": 8802,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 2611.0,
+  "estimated_us": 2573.22953592294,
+  "estimated_busy_us": {
+   "PE": 2527.795,
+   "DVE": 424.1501692863844,
+   "ACT": 353.72264000000087,
+   "POOL": 343.2,
+   "DMA": 1130.0212854700928
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 15176,
+  "undecoded": [],
+  "measure_s": 17.2
+ },
+ {
+  "workload": "matmul_add_relu",
+  "kernel": 12,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 2048, 'K': 512, 'M': 2048} placement=6",
+  "configurations": 8802,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 1991.0,
+  "estimated_us": 1930.924206580126,
+  "estimated_busy_us": {
+   "PE": 1871.11025,
+   "DVE": 361.98374054161303,
+   "ACT": 362.2611200000011,
+   "POOL": 249.6,
+   "DMA": 836.7437673653164
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 11386,
+  "undecoded": [],
+  "measure_s": 16.4
+ },
+ {
+  "workload": "matmul_add_relu",
+  "kernel": 13,
+  "selected": false,
+  "config": "group 0 perm=N_M_K tiles={'N': 128, 'M': 1024, 'K': 128} placement=1",
+  "configurations": 8802,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 5675.0,
+  "estimated_us": 5556.168309075304,
+  "estimated_busy_us": {
+   "PE": 3368.407,
+   "DVE": 502.9835026197107,
+   "ACT": 263.546399999999,
+   "POOL": 2745.6,
+   "DMA": 5498.667113234647
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 62317,
+  "undecoded": [],
+  "measure_s": 31.6
+ },
+ {
+  "workload": "matmul_add_relu",
+  "kernel": 14,
+  "selected": false,
+  "config": "group 0 perm=N_M_K tiles={'N': 4096, 'M': 128, 'K': 256} placement=15",
+  "configurations": 8802,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 3641.0,
+  "estimated_us": 3029.4367772109867,
+  "estimated_busy_us": {
+   "PE": 2457.324,
+   "DVE": 257.00024859368443,
+   "ACT": 455.23572000000036,
+   "POOL": 83.2,
+   "DMA": 1667.2792030174905
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 13952,
+  "undecoded": [],
+  "measure_s": 16.9
+ },
+ {
+  "workload": "matmul_add_relu",
+  "kernel": 15,
+  "selected": false,
+  "config": "group 0 perm=M_N_K tiles={'M': 1024, 'N': 2048, 'K': 256} placement=5",
+  "configurations": 8802,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 2001.0,
+  "estimated_us": 1985.9820233139046,
+  "estimated_busy_us": {
+   "PE": 1893.5895,
+   "DVE": 334.0837405416135,
+   "ACT": 385.5029600000011,
+   "POOL": 416.0,
+   "DMA": 544.3665853026336
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 11002,
+  "undecoded": [],
+  "measure_s": 14.8
+ },
+ {
+  "workload": "matmul_add_relu",
+  "kernel": 16,
+  "selected": false,
+  "config": "group 0 perm=M_N_K tiles={'M': 1024, 'N': 4096, 'K': 256} placement=10",
+  "configurations": 8802,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 3420.0,
+  "estimated_us": 3207.0725338110797,
+  "estimated_busy_us": {
+   "PE": 2589.0995,
+   "DVE": 985.6968277081091,
+   "ACT": 384.52403999999984,
+   "POOL": 191.1,
+   "DMA": 2150.446502880381
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 18379,
+  "undecoded": [],
+  "measure_s": 16.7
+ },
+ {
+  "workload": "matmul_add_relu",
+  "kernel": 17,
+  "selected": false,
+  "config": "group 0 perm=M_K_N_interleaved tiles={'M': 512, 'K': 512, 'N': 2048} placement=3",
+  "configurations": 8802,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 1958.0,
+  "estimated_us": 1917.924462567932,
+  "estimated_busy_us": {
+   "PE": 1864.2505,
+   "DVE": 338.6670738749469,
+   "ACT": 381.9043600000012,
+   "POOL": 748.8,
+   "DMA": 917.3845065061838
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 12064,
+  "undecoded": [],
+  "measure_s": 16.8
+ },
+ {
+  "workload": "matmul_add_relu",
+  "kernel": 18,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 1024, 'K': 512, 'M': 1024} placement=13",
+  "configurations": 8802,
+  "sampled": 24,
+  "distinct_kernels": 19,
+  "measured_us": 2709.0,
+  "estimated_us": 2628.904187936487,
+  "estimated_busy_us": {
+   "PE": 2543.531,
+   "DVE": 390.3668359530508,
+   "ACT": 383.30172000000135,
+   "POOL": 343.2,
+   "DMA": 1106.9456600374447
+  },
+  "estimate_status": "complete",
+  "neff_instructions": 14863,
+  "undecoded": [],
+  "measure_s": 17.0
+ },
+ {
+  "workload": "mamba",
+  "kernel": 0,
+  "selected": true,
+  "config": "selected",
+  "configurations": 4260,
+  "sampled": 24,
+  "distinct_kernels": 18,
+  "measured_us": 1292.0,
+  "estimated_us": 1093.4935397213153,
+  "estimated_busy_us": {
+   "PE": 756.438,
+   "DVE": 567.5297885300707,
+   "ACT": 809.3665200000219,
+   "POOL": 253.5,
+   "DMA": 238.77483132540348
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 10608,
+  "undecoded": [
+   "DVE I-46-0: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-1: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-2: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-3: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-4: undecoded opcode TensorTensorScanArith"
+  ],
+  "measure_s": 16.7
+ },
+ {
+  "workload": "mamba",
+  "kernel": 1,
+  "selected": false,
+  "config": "group 2 perm=N_M_K tiles={'N': 512, 'M': 128, 'K': 2048} placement=5",
+  "configurations": 4260,
+  "sampled": 24,
+  "distinct_kernels": 18,
+  "measured_us": 1358.0,
+  "estimated_us": 1130.4852479565477,
+  "estimated_busy_us": {
+   "PE": 771.555,
+   "DVE": 567.3777051967373,
+   "ACT": 809.7732000000219,
+   "POOL": 253.5,
+   "DMA": 272.4682273492831
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 10660,
+  "undecoded": [
+   "DVE I-46-0: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-1: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-2: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-3: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-4: undecoded opcode TensorTensorScanArith"
+  ],
+  "measure_s": 16.0
+ },
+ {
+  "workload": "mamba",
+  "kernel": 2,
+  "selected": false,
+  "config": "group 2 perm=M_K_N_interleaved tiles={'M': 128, 'K': 256, 'N': 128} placement=1",
+  "configurations": 4260,
+  "sampled": 24,
+  "distinct_kernels": 18,
+  "measured_us": 1531.0,
+  "estimated_us": 1155.6752366642181,
+  "estimated_busy_us": {
+   "PE": 779.992,
+   "DVE": 576.8131218634064,
+   "ACT": 809.0724800000219,
+   "POOL": 273.0,
+   "DMA": 328.5777691441894
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 15445,
+  "undecoded": [
+   "DVE I-46-0: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-1: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-2: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-3: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-4: undecoded opcode TensorTensorScanArith"
+  ],
+  "measure_s": 17.0
+ },
+ {
+  "workload": "mamba",
+  "kernel": 3,
+  "selected": false,
+  "config": "group 0 perm=M_N_K tiles={'M': 256, 'N': 1024, 'K': 256} placement=1",
+  "configurations": 4260,
+  "sampled": 24,
+  "distinct_kernels": 18,
+  "measured_us": 1346.0,
+  "estimated_us": 1133.730360003086,
+  "estimated_busy_us": {
+   "PE": 770.706,
+   "DVE": 579.6818718634045,
+   "ACT": 788.5768800000196,
+   "POOL": 247.0,
+   "DMA": 234.39497725692573
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 10427,
+  "undecoded": [
+   "DVE I-46-0: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-1: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-2: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-3: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-4: undecoded opcode TensorTensorScanArith"
+  ],
+  "measure_s": 16.0
+ },
+ {
+  "workload": "mamba",
+  "kernel": 4,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 512, 'K': 2560, 'M': 128} placement=9",
+  "configurations": 4260,
+  "sampled": 24,
+  "distinct_kernels": 18,
+  "measured_us": 1289.0,
+  "estimated_us": 1096.3124711830933,
+  "estimated_busy_us": {
+   "PE": 753.34,
+   "DVE": 568.9464551967376,
+   "ACT": 809.6844800000218,
+   "POOL": 253.5,
+   "DMA": 245.22508624187893
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 10407,
+  "undecoded": [
+   "DVE I-46-0: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-1: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-2: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-3: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-4: undecoded opcode TensorTensorScanArith"
+  ],
+  "measure_s": 17.1
+ },
+ {
+  "workload": "mamba",
+  "kernel": 5,
+  "selected": false,
+  "config": "group 2 perm=N_K_M_interleaved tiles={'N': 2048, 'K': 4096, 'M': 256} placement=0",
+  "configurations": 4260,
+  "sampled": 24,
+  "distinct_kernels": 18,
+  "measured_us": 1301.0,
+  "estimated_us": 1094.5006449298558,
+  "estimated_busy_us": {
+   "PE": 750.27,
+   "DVE": 566.2318768201098,
+   "ACT": 808.8893200000218,
+   "POOL": 249.6,
+   "DMA": 244.50652024197672
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 10581,
+  "undecoded": [
+   "DVE I-46-0: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-1: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-2: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-3: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-4: undecoded opcode TensorTensorScanArith"
+  ],
+  "measure_s": 15.5
+ },
+ {
+  "workload": "mamba",
+  "kernel": 6,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 4096, 'K': 512, 'M': 256} placement=0",
+  "configurations": 4260,
+  "sampled": 24,
+  "distinct_kernels": 18,
+  "measured_us": 1412.0,
+  "estimated_us": 1123.8705579686477,
+  "estimated_busy_us": {
+   "PE": 765.301,
+   "DVE": 566.7131218634044,
+   "ACT": 814.0044800000226,
+   "POOL": 240.5,
+   "DMA": 244.89175595151156
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 11843,
+  "undecoded": [
+   "DVE I-46-0: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-1: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-2: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-3: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-6: undecoded opcode TensorTensorScanArith"
+  ],
+  "measure_s": 16.8
+ },
+ {
+  "workload": "mamba",
+  "kernel": 7,
+  "selected": false,
+  "config": "group 2 perm=N_K_M_interleaved tiles={'N': 128, 'K': 4096, 'M': 256} placement=4",
+  "configurations": 4260,
+  "sampled": 24,
+  "distinct_kernels": 18,
+  "measured_us": 1777.0,
+  "estimated_us": 1250.0853356637394,
+  "estimated_busy_us": {
+   "PE": 829.496,
+   "DVE": 573.2047885300708,
+   "ACT": 810.6992000000221,
+   "POOL": 273.0,
+   "DMA": 408.94589594951066
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 13955,
+  "undecoded": [
+   "DVE I-46-0: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-1: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-2: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-3: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-4: undecoded opcode TensorTensorScanArith"
+  ],
+  "measure_s": 16.3
+ },
+ {
+  "workload": "mamba",
+  "kernel": 8,
+  "selected": false,
+  "config": "group 2 perm=M_N_K tiles={'M': 256, 'N': 2048, 'K': 512} placement=5",
+  "configurations": 4260,
+  "sampled": 24,
+  "distinct_kernels": 18,
+  "measured_us": 1297.0,
+  "estimated_us": 1086.6761303872258,
+  "estimated_busy_us": {
+   "PE": 738.259,
+   "DVE": 565.5131268201098,
+   "ACT": 809.2135200000218,
+   "POOL": 249.6,
+   "DMA": 235.09087706012824
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 10581,
+  "undecoded": [
+   "DVE I-46-0: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-1: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-2: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-3: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-4: undecoded opcode TensorTensorScanArith"
+  ],
+  "measure_s": 16.3
+ },
+ {
+  "workload": "mamba",
+  "kernel": 9,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 128, 'K': 1024, 'M': 256} placement=1",
+  "configurations": 4260,
+  "sampled": 24,
+  "distinct_kernels": 18,
+  "measured_us": 1327.0,
+  "estimated_us": 1138.8958747144823,
+  "estimated_busy_us": {
+   "PE": 765.634,
+   "DVE": 578.2339551967378,
+   "ACT": 810.7893200000219,
+   "POOL": 292.5,
+   "DMA": 251.1937856192278
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 11916,
+  "undecoded": [
+   "DVE I-46-0: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-1: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-2: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-3: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-4: undecoded opcode TensorTensorScanArith"
+  ],
+  "measure_s": 16.4
+ },
+ {
+  "workload": "mamba",
+  "kernel": 10,
+  "selected": false,
+  "config": "group 2 perm=N_K_M_interleaved tiles={'N': 2048, 'K': 256, 'M': 128} placement=0",
+  "configurations": 4260,
+  "sampled": 24,
+  "distinct_kernels": 18,
+  "measured_us": 1299.0,
+  "estimated_us": 1094.5006449298558,
+  "estimated_busy_us": {
+   "PE": 750.27,
+   "DVE": 566.2318768201098,
+   "ACT": 808.8893200000218,
+   "POOL": 249.6,
+   "DMA": 244.50652024197672
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 10581,
+  "undecoded": [
+   "DVE I-46-0: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-1: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-2: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-3: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-4: undecoded opcode TensorTensorScanArith"
+  ],
+  "measure_s": 15.1
+ },
+ {
+  "workload": "mamba",
+  "kernel": 11,
+  "selected": false,
+  "config": "group 0 perm=M_K_N_interleaved tiles={'M': 128, 'K': 2048, 'N': 128} placement=0",
+  "configurations": 4260,
+  "sampled": 24,
+  "distinct_kernels": 18,
+  "measured_us": 1380.0,
+  "estimated_us": 1196.2118552589245,
+  "estimated_busy_us": {
+   "PE": 788.271,
+   "DVE": 587.1422885300715,
+   "ACT": 807.5668400000217,
+   "POOL": 292.5,
+   "DMA": 319.541084939823
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 12073,
+  "undecoded": [
+   "DVE I-46-0: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-1: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-2: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-3: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-4: undecoded opcode TensorTensorScanArith"
+  ],
+  "measure_s": 17.3
+ },
+ {
+  "workload": "mamba",
+  "kernel": 12,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 2048, 'K': 256, 'M': 128} placement=4",
+  "configurations": 4260,
+  "sampled": 24,
+  "distinct_kernels": 18,
+  "measured_us": 1332.0,
+  "estimated_us": 1134.2610617942025,
+  "estimated_busy_us": {
+   "PE": 754.888,
+   "DVE": 581.1631317768168,
+   "ACT": 788.8624400000198,
+   "POOL": 245.7,
+   "DMA": 242.33633105010009
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 10266,
+  "undecoded": [
+   "DVE I-46-0: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-1: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-2: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-3: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-4: undecoded opcode TensorTensorScanArith"
+  ],
+  "measure_s": 15.7
+ },
+ {
+  "workload": "mamba",
+  "kernel": 13,
+  "selected": false,
+  "config": "group 0 perm=N_M_K tiles={'N': 2048, 'M': 256, 'K': 2048} placement=2",
+  "configurations": 4260,
+  "sampled": 24,
+  "distinct_kernels": 18,
+  "measured_us": 1334.0,
+  "estimated_us": 1134.2610617942025,
+  "estimated_busy_us": {
+   "PE": 754.888,
+   "DVE": 581.1631317768168,
+   "ACT": 788.8624400000198,
+   "POOL": 245.7,
+   "DMA": 242.33633105010009
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 10266,
+  "undecoded": [
+   "DVE I-46-0: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-1: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-2: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-3: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-4: undecoded opcode TensorTensorScanArith"
+  ],
+  "measure_s": 15.6
+ },
+ {
+  "workload": "mamba",
+  "kernel": 14,
+  "selected": false,
+  "config": "group 0 perm=N_K_M_interleaved tiles={'N': 512, 'K': 512, 'M': 256} placement=0",
+  "configurations": 4260,
+  "sampled": 24,
+  "distinct_kernels": 18,
+  "measured_us": 1291.0,
+  "estimated_us": 1096.3124711830933,
+  "estimated_busy_us": {
+   "PE": 753.34,
+   "DVE": 568.9464551967376,
+   "ACT": 809.6844800000218,
+   "POOL": 253.5,
+   "DMA": 245.22508624187893
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 10407,
+  "undecoded": [
+   "DVE I-46-0: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-1: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-2: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-3: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-4: undecoded opcode TensorTensorScanArith"
+  ],
+  "measure_s": 16.3
+ },
+ {
+  "workload": "mamba",
+  "kernel": 15,
+  "selected": false,
+  "config": "group 0 perm=M_K_N_interleaved tiles={'M': 128, 'K': 2048, 'N': 4096} placement=3",
+  "configurations": 4260,
+  "sampled": 24,
+  "distinct_kernels": 18,
+  "measured_us": 1599.0,
+  "estimated_us": 1205.9442329874141,
+  "estimated_busy_us": {
+   "PE": 828.858,
+   "DVE": 568.3214551967378,
+   "ACT": 810.7031600000222,
+   "POOL": 240.5,
+   "DMA": 334.4047215788194
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 13617,
+  "undecoded": [
+   "DVE I-46-2: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-3: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-0: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-1: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-4: undecoded opcode TensorTensorScanArith"
+  ],
+  "measure_s": 16.2
+ },
+ {
+  "workload": "mamba",
+  "kernel": 16,
+  "selected": false,
+  "config": "group 0 perm=N_M_K tiles={'N': 4096, 'M': 128, 'K': 1024} placement=5",
+  "configurations": 4260,
+  "sampled": 24,
+  "distinct_kernels": 18,
+  "measured_us": 1410.0,
+  "estimated_us": 1123.8705579686477,
+  "estimated_busy_us": {
+   "PE": 765.301,
+   "DVE": 566.7131218634044,
+   "ACT": 814.0044800000226,
+   "POOL": 240.5,
+   "DMA": 244.89175595151156
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 11843,
+  "undecoded": [
+   "DVE I-46-0: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-1: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-2: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-3: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-6: undecoded opcode TensorTensorScanArith"
+  ],
+  "measure_s": 15.5
+ },
+ {
+  "workload": "mamba",
+  "kernel": 17,
+  "selected": false,
+  "config": "group 2 perm=M_N_K tiles={'M': 128, 'N': 2048, 'K': 128} placement=4",
+  "configurations": 4260,
+  "sampled": 24,
+  "distinct_kernels": 18,
+  "measured_us": 1344.0,
+  "estimated_us": 1149.2640118412262,
+  "estimated_busy_us": {
+   "PE": 763.78,
+   "DVE": 565.0777101534431,
+   "ACT": 809.9142400000219,
+   "POOL": 249.6,
+   "DMA": 324.37340840198993
+  },
+  "estimate_status": "partial",
+  "neff_instructions": 10799,
+  "undecoded": [
+   "DVE I-46-0: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-1: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-2: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-3: undecoded opcode TensorTensorScanArith",
+   "DVE I-46-4: undecoded opcode TensorTensorScanArith"
+  ],
+  "measure_s": 16.2
+ }
+]

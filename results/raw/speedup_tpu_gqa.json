@@ -1,0 +1,12 @@
+[
+ {
+  "workload": "gqa",
+  "correct": true,
+  "max_err_pct": 0.003875788150731625,
+  "step_us": 376.2499982258305,
+  "step_timing": "wall-clock",
+  "xla_us": 595.0299964752048,
+  "speedup": 1.5814750811455407,
+  "error": null
+ }
+]

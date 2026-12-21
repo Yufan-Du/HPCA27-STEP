@@ -1,0 +1,12 @@
+[
+ {
+  "workload": "ffn_block",
+  "correct": true,
+  "max_err_pct": 0.34417111979466386,
+  "step_us": 861.9889995316043,
+  "step_timing": "wall-clock",
+  "xla_us": 1058.4600095171481,
+  "speedup": 1.2279275142632957,
+  "error": null
+ }
+]

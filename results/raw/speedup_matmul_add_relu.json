@@ -1,0 +1,12 @@
+[
+ {
+  "workload": "matmul_add_relu",
+  "correct": true,
+  "max_err_pct": 0.0281916342199563,
+  "step_us": 2580.0,
+  "step_timing": "nki.benchmark",
+  "neuronxcc_us": 3289.549332112074,
+  "speedup": 1.275019120973672,
+  "error": null
+ }
+]

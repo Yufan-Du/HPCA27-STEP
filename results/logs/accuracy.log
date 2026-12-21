@@ -1,0 +1,152 @@
+[W1219 23:53:21.997129528 OperatorEntry.cpp:208] Warning: Warning only once for all operators,  other operators may also be overridden.
+  Overriding a previously registered kernel for the same operator and the same dispatch key
+  operator: aten::gather.out(Tensor self, int dim, Tensor index, *, bool sparse_grad=False, Tensor(a!) out) -> Tensor(a!)
+    registered at /pytorch/build/aten/src/ATen/RegisterSchema.cpp:6
+  dispatch key: PrivateUse1
+  previous kernel: registered at /pytorch/build/aten/src/ATen/RegisterCPU_3.cpp:7637
+       new kernel: registered at NeuronDispatcher.cpp:0 (function operator())
+== rope
+   2160 configurations, 24 sampled, 1 distinct kernels
+   kernel  0: measured 405.0 us, estimated 372.2 us 
+== layernorm
+   864 configurations, 24 sampled, 1 distinct kernels
+   kernel  0: measured 60.0 us, estimated 37.8 us 
+== attention_core
+   2025 configurations, 24 sampled, 1 distinct kernels
+   kernel  0: measured 3685.0 us, estimated 4993.5 us 
+== gqa
+   2025 configurations, 24 sampled, 1 distinct kernels
+   kernel  0: measured 3255.0 us, estimated 4598.4 us 
+== mha_qkv_proj
+   34230 configurations, 24 sampled, 16 distinct kernels
+   kernel  0: measured 1499.0 us, estimated 1433.7 us 
+   kernel  1: measured 1900.0 us, estimated 1712.7 us 
+   kernel  2: measured 1654.0 us, estimated 1450.4 us 
+   kernel  3: measured 1661.0 us, estimated 1417.2 us 
+   kernel  4: measured 2002.0 us, estimated 1731.3 us 
+   kernel  5: measured 1968.0 us, estimated 1678.8 us 
+   kernel  6: measured 1531.0 us, estimated 1464.0 us 
+   kernel  7: measured 1568.0 us, estimated 1480.6 us 
+   kernel  8: measured 2011.0 us, estimated 1691.1 us 
+   kernel  9: measured 1515.0 us, estimated 1463.7 us 
+   kernel 10: measured 1715.0 us, estimated 1667.2 us 
+   kernel 11: measured 2975.0 us, estimated 2659.2 us 
+   kernel 12: measured 1967.0 us, estimated 1692.6 us 
+   kernel 13: measured 1640.0 us, estimated 1463.6 us 
+   kernel 14: measured 2784.0 us, estimated 2501.1 us 
+   kernel 15: measured 2762.0 us, estimated 2509.4 us 
+== norm_qkproj
+   61614 configurations, 24 sampled, 19 distinct kernels
+   kernel  0: measured 1307.0 us, estimated 1242.4 us 
+   kernel  1: measured 1466.0 us, estimated 1411.5 us 
+   kernel  2: measured 1299.0 us, estimated 1256.8 us 
+   kernel  3: measured 1777.0 us, estimated 1476.2 us 
+   kernel  4: measured 3035.0 us, estimated 2411.6 us 
+   kernel  5: measured 1347.0 us, estimated 1296.5 us 
+   kernel  6: measured 2070.0 us, estimated 2214.2 us 
+   kernel  7: measured 1323.0 us, estimated 1250.4 us 
+   kernel  8: measured 1338.0 us, estimated 1264.6 us 
+   kernel  9: measured 1312.0 us, estimated 1254.0 us 
+   kernel 10: measured 1885.0 us, estimated 1646.4 us 
+   kernel 11: measured 1337.0 us, estimated 1295.3 us 
+   kernel 12: measured 1342.0 us, estimated 1284.5 us 
+   kernel 13: measured 2508.0 us, estimated 1839.0 us 
+   kernel 14: measured 3090.0 us, estimated 2400.1 us 
+   kernel 15: measured 2119.0 us, estimated 1774.8 us 
+   kernel 16: measured 1745.0 us, estimated 1465.8 us 
+   kernel 17: measured 1364.0 us, estimated 1303.2 us 
+   kernel 18: measured 1340.0 us, estimated 1385.1 us 
+== qknorm
+   900 configurations, 24 sampled, 5 distinct kernels
+   kernel  0: measured 2018.0 us, estimated 2003.0 us 
+   kernel  1: measured 2068.0 us, estimated 2068.9 us 
+   kernel  2: measured 2022.0 us, estimated 1954.6 us 
+   kernel  3: measured 2053.0 us, estimated 2058.6 us 
+   kernel  4: measured 2017.0 us, estimated 1954.7 us 
+== ffn_block
+   13040 configurations, 24 sampled, 14 distinct kernels
+   kernel  0: measured 7759.0 us, estimated 7451.8 us 
+   kernel  1: measured 7758.0 us, estimated 7548.7 us 
+   kernel  2: measured 11988.0 us, estimated 10401.8 us 
+   kernel  3: measured 7737.0 us, estimated 7504.0 us 
+   kernel  4: measured 22855.0 us, estimated 15805.5 us 
+   kernel  5: measured 7795.0 us, estimated 7543.4 us 
+   kernel  6: measured 7545.0 us, estimated 7341.5 us 
+   kernel  7: measured 7590.0 us, estimated 7436.1 us 
+   kernel  8: measured 8752.0 us, estimated 7511.7 us 
+   kernel  9: measured 12047.0 us, estimated 13027.0 us 
+   kernel 10: measured 7790.0 us, estimated 7989.1 us 
+   kernel 11: measured 7681.0 us, estimated 8113.4 us 
+   kernel 12: measured 7755.0 us, estimated 8118.3 us 
+   kernel 13: measured 8502.0 us, estimated 8032.2 us 
+== matmul_add_relu
+   8802 configurations, 24 sampled, 19 distinct kernels
+   kernel  0: measured 2576.0 us, estimated 2536.4 us 
+   kernel  1: measured 6391.0 us, estimated 6158.9 us 
+   kernel  2: measured 3759.0 us, estimated 3319.5 us 
+   kernel  3: measured 2736.0 us, estimated 2702.2 us 
+   kernel  4: measured 1925.0 us, estimated 1882.7 us 
+   kernel  5: measured 1928.0 us, estimated 1879.0 us 
+   kernel  6: measured 2609.0 us, estimated 2573.2 us 
+   kernel  7: measured 3572.0 us, estimated 3352.3 us 
+   kernel  8: measured 15062.0 us, estimated 15101.9 us 
+   kernel  9: measured 2679.0 us, estimated 2607.2 us 
+   kernel 10: measured 2591.0 us, estimated 2541.4 us 
+   kernel 11: measured 2611.0 us, estimated 2573.2 us 
+   kernel 12: measured 1991.0 us, estimated 1930.9 us 
+   kernel 13: measured 5675.0 us, estimated 5556.2 us 
+   kernel 14: measured 3641.0 us, estimated 3029.4 us 
+   kernel 15: measured 2001.0 us, estimated 1986.0 us 
+   kernel 16: measured 3420.0 us, estimated 3207.1 us 
+   kernel 17: measured 1958.0 us, estimated 1917.9 us 
+   kernel 18: measured 2709.0 us, estimated 2628.9 us 
+== mamba
+   4260 configurations, 24 sampled, 18 distinct kernels
+   kernel  0: measured 1292.0 us, estimated 1093.5 us 
+   kernel  1: measured 1358.0 us, estimated 1130.5 us 
+   kernel  2: measured 1531.0 us, estimated 1155.7 us 
+   kernel  3: measured 1346.0 us, estimated 1133.7 us 
+   kernel  4: measured 1289.0 us, estimated 1096.3 us 
+   kernel  5: measured 1301.0 us, estimated 1094.5 us 
+   kernel  6: measured 1412.0 us, estimated 1123.9 us 
+   kernel  7: measured 1777.0 us, estimated 1250.1 us 
+   kernel  8: measured 1297.0 us, estimated 1086.7 us 
+   kernel  9: measured 1327.0 us, estimated 1138.9 us 
+   kernel 10: measured 1299.0 us, estimated 1094.5 us 
+   kernel 11: measured 1380.0 us, estimated 1196.2 us 
+   kernel 12: measured 1332.0 us, estimated 1134.3 us 
+   kernel 13: measured 1334.0 us, estimated 1134.3 us 
+   kernel 14: measured 1291.0 us, estimated 1096.3 us 
+   kernel 15: measured 1599.0 us, estimated 1205.9 us 
+   kernel 16: measured 1410.0 us, estimated 1123.9 us 
+   kernel 17: measured 1344.0 us, estimated 1149.3 us 
+# Latency estimation accuracy
+
+Spearman per workload where it has at least 5 kernels.
+
+| Workload | Kernels | Spearman | Median abs err |
+|---|---|---|---|
+| RoPE | 1 | - | 8.1% |
+| LayerNorm | 1 | - | 36.9% |
+| MHA | 1 | - | 35.5% |
+| GQA | 1 | - | 41.3% |
+| QKV Proj | 16 | 0.853 | 10.4% |
+| Norm+QKProj | 19 | 0.963 | 5.5% |
+| QKNorm | 5 | 0.700 | 0.8% |
+| SwiGLU FFN | 14 | 0.675 | 4.3% |
+| MatMul+ReLU | 19 | 0.989 | 2.2% |
+| Mamba SSM | 18 | 0.752 | 15.8% |
+| Pooled | 95 | 0.971 | 6.2% |
+
+Environment:
+
+- date_utc: 2026-12-20
+- instance_type: trn2.48xlarge
+- neuronx-cc: 2.0.260498.0a0+15be4ee3
+- torch: 2.11.0
+- torch-xla: 2.11.0
+- torch-neuronx: 2.11.3.0.19138+4dee388.dev
+- ortools: 9.15.6755
+- aws-neuronx-runtime-lib: 2.34.10.0-ac18d186d
+- aws-neuronx-tools: 2.32.28.0-526c2b7f6
+- sampling seed: 0

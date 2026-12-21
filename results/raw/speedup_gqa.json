@@ -1,0 +1,12 @@
+[
+ {
+  "workload": "gqa",
+  "correct": true,
+  "max_err_pct": 0.00032442589444140753,
+  "step_us": 3269.0,
+  "step_timing": "nki.benchmark",
+  "neuronxcc_us": 7216.370012611151,
+  "speedup": 2.2075160638149742,
+  "error": null
+ }
+]

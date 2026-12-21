@@ -1,0 +1,12 @@
+[
+ {
+  "workload": "layernorm",
+  "correct": true,
+  "max_err_pct": 0.2938804432120386,
+  "step_us": 163.7499954085797,
+  "step_timing": "wall-clock",
+  "xla_us": 165.1700004003942,
+  "speedup": 1.0086717864527042,
+  "error": null
+ }
+]

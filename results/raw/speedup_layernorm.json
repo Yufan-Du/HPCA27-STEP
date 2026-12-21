@@ -1,0 +1,12 @@
+[
+ {
+  "workload": "layernorm",
+  "correct": true,
+  "max_err_pct": 0.046489670010521275,
+  "step_us": 60.0,
+  "step_timing": "nki.benchmark",
+  "neuronxcc_us": 558.9871667325497,
+  "speedup": 9.316452778875828,
+  "error": null
+ }
+]

@@ -1,0 +1,12 @@
+[
+ {
+  "workload": "rope",
+  "correct": true,
+  "max_err_pct": 0.01025347876400781,
+  "step_us": 387.0,
+  "step_timing": "nki.benchmark",
+  "neuronxcc_us": 3141.8380327522755,
+  "speedup": 8.118444529075648,
+  "error": null
+ }
+]

@@ -1,0 +1,11 @@
+workload,case,correct,max_err_pct,neuronxcc_us,step_us,speedup,error
+RoPE,rope,PASS,0.0103,3141.8,387.0,8.12,
+LayerNorm,layernorm,PASS,0.0465,559.0,60.0,9.32,
+MHA,attention_core,PASS,0.0101,7433.0,3740.0,1.99,
+GQA,gqa,PASS,0.0003,7216.4,3269.0,2.21,
+QKV Proj,mha_qkv_proj,PASS,0.0481,3984.0,1439.0,2.77,
+Norm+QKProj,norm_qkproj,PASS,0.0458,3085.3,1331.0,2.32,
+QKNorm,qknorm,PASS,0.0048,3300.8,2069.0,1.6,
+SwiGLU FFN,ffn_block,PASS,0.0375,10370.2,7697.0,1.35,
+MatMul+ReLU,matmul_add_relu,PASS,0.0282,3289.5,2580.0,1.28,
+Mamba SSM,mamba,PASS,0.2516,88539.3,1292.0,68.53,

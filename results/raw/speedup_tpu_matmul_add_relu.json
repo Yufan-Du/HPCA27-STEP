@@ -1,0 +1,12 @@
+[
+ {
+  "workload": "matmul_add_relu",
+  "correct": true,
+  "max_err_pct": 0.22583624243495892,
+  "step_us": 397.57000922691077,
+  "step_timing": "wall-clock",
+  "xla_us": 414.95999903418124,
+  "speedup": 1.0437406982510726,
+  "error": null
+ }
+]
