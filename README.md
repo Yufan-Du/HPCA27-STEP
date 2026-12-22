@@ -5,6 +5,7 @@
 ### Composable Performance Modeling for Coupled Program Transformation and Kernel Scheduling on Multi-Engine NPUs
 
 [![HPCA 2027](https://img.shields.io/badge/HPCA-2027-1f6feb.svg)](#citation)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.32631-b31b1b.svg)](https://arxiv.org/abs/2612.32631)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
 **This is the official code repository for STEP (HPCA 2027).**
@@ -257,6 +258,7 @@ If you find STEP useful in your research, please cite our paper:
   title     = {Composable Performance Modeling for Coupled Program Transformation and Kernel Scheduling on Multi-Engine {NPUs}},
   author    = {Du, Yufan and Wang, Chengyue and He, Zifan and Cong, Jason},
   booktitle = {Proceedings of the IEEE International Symposium on High-Performance Computer Architecture (HPCA)},
-  year      = {2027}
+  year      = {2027},
+  note      = {arXiv:2612.32631}
 }
 ```
